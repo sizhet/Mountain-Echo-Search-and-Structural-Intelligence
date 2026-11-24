@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use, discuss, validate, or extend this research, please cite this version of the repository."
+title: "Mountain-Echo Search and Structural Intelligence (MES-SI): From Shared Triggering to Growing Discoverability Intelligence"
+type: software
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+  - name: GPT-Obot
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence"
+abstract: >-
+  MES-SI is a brain-inspired, specification-first research framework for
+  perspective-triggered associative localization, in-place evidence computing,
+  shared triggering, and growing discoverability intelligence. It explores
+  vertical knowledge representations and horizontal associations, individual
+  and group calling, variable-granularity localization, competitive recognition,
+  and residual-driven structural growth. Its central research direction is the
+  co-evolution of knowledge, search structures, and search methods, including
+  individual and collective discoverability and anticipatory preparation for
+  future computation. The repository provides conceptual papers, computational
+  specifications, illustrative examples, extensions, and a research validation
+  roadmap for Collective Learning. Engineering benefits and biological or
+  evolutionary explanations remain subject to independent validation.
+keywords:
+  - Structural Intelligence
+  - Mountain-Echo Search
+  - Associative Localization
+  - Shared Triggering
+  - In-Place Computing
+  - Discoverability Intelligence
+  - Collective Discoverability
+  - Anticipatory Structural Intelligence
+  - Triple Co-Evolution
+  - Method Learning
+  - Brain-Inspired Computing
+  - Collective Learning
+  - Residual-Driven Growth
+# Add date-released (YYYY-MM-DD) after the actual release.
+# Add doi after the version-specific Zenodo DOI is registered.
+# GPT-Obot denotes the AI collaboration credit used by this research series.
