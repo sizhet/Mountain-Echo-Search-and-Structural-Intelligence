@@ -1,0 +1,33 @@
+Mountain-Echo Search and Structural Intelligence (MES-SI)
+From Shared Triggering to Growing Discoverability Intelligence
+
+Version: 0.1.0
+Research collaboration: Sizhe Tan & GPT-Obot (AI collaborator)
+
+How can we recognize a familiar animal almost immediately, or identify a song from a short fragment, despite the large number of possible candidates? What alternative computational architectures might these everyday experiences inspire?
+
+Mountain-Echo Search and Structural Intelligence (MES-SI) is a specification-first research framework exploring perspective-triggered associative localization, in-place evidence computing, and the co-evolution of knowledge, search structures, and search methods.
+
+The mountain-echo metaphor suggests a computational organization in which a query calls relevant perspectives, associated knowledge nodes respond, and candidate knowledge entities accumulate evidence locally. Vertical knowledge representations are connected through horizontal perspective associations. Individual, parallel, group, and hierarchical calling are alternative implementation choices rather than assumptions about a single mandatory topology. Variable-granularity localization, competitive recognition, and bounded asynchronous evidence accumulation provide further opportunities for adaptive search.
+
+The central research extension is Growing Discoverability Intelligence. Instead of treating knowledge exclusively as passive data, MES-SI investigates how knowledge entities might participate in their own discovery, learn to be discovered together, and prepare useful structures for future computation. Search methods themselves may also learn from evidence, resource costs, and unresolved residuals. This leads to a proposed Triple Co-Evolution of Knowledge, Search Structure, and Search Method.
+
+Brain-inspired thinking provides an additional research perspective. Selective activation, local computation, shared triggering, incremental growth, and timely response under resource constraints invite us to reconsider conventional programming assumptions. The possible evolutionary relationship between survival-related danger triggering and generalized associative search is presented as an open biological hypothesis, not as an established explanation of brain mechanisms.
+
+The initial research package comprises six core papers, four computational specifications, five bottom-up examples, four extensions, and six research-governance documents. It includes 26 research claims, 16 testable hypotheses, 24 open questions, 16 registered structural claims, 78 proposed conformance checks, and a progressive validation roadmap. These are research assets and proposed checks, not counts of confirmed scientific discoveries or passed tests.
+
+MES-SI does not claim that associative memory, inverted indexing, spreading activation, event-driven computation, adaptive indexing, or distributed evidence aggregation are individually new. Its candidate contribution lies in their structural integration and the explicit investigation of growing discoverability and method learning. Fair comparisons with optimized inverted indexes, dynamic nearest-neighbor methods, distributed aggregation, and adaptive retrieval are essential. Small illustrative examples support limited computational observations; large-scale performance, autonomous learning, physical in-place computing, and biological hypotheses require further independent validation.
+
+This project is an open Collective Learning Relay Piece. Researchers are invited to contribute a small reproducible experiment, a stronger baseline, a counterexample, a more efficient implementation, a biological critique, or a transferable structural improvement. Agreement with the entire framework is not required. Negative evidence and clearly localized limitations are valuable research outcomes.
+
+Make knowledge easier to find.
+Let knowledge learn how to be found.
+Let search intelligence grow with knowledge.
+
+Repository (planned release location):
+https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence
+
+License: Apache-2.0
+DOI and formal publication date: pending registration and release.
+
+Keywords: Mountain-Echo Search; Associative Localization; In-Place Computing; Shared Triggering; Discoverability Intelligence; Collective Discoverability; Anticipatory Structural Intelligence; Triple Co-Evolution; Method Learning; Brain-Inspired Computing; Structural Intelligence; Collective Learning; Residual-Driven Growth.
