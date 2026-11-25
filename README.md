@@ -262,4 +262,11 @@ Use [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json) for release me
 
 ---
 
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **Let the brain inspire alternative computational structures. Let specifications clarify what is proposed. Let strong baselines and evidence decide what works. Let residuals open the next Relay.**
