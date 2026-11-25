@@ -1,0 +1,39 @@
+{
+  "title": "Mountain-Echo Search and Structural Intelligence (MES-SI): From Shared Triggering to Growing Discoverability Intelligence",
+  "upload_type": "software",
+  "description": "<p>MES-SI is a brain-inspired, specification-first research framework for perspective-triggered associative localization, in-place evidence computing, shared triggering, and growing discoverability intelligence. It explores vertical knowledge representations and horizontal associations, individual and group calling, variable-granularity localization, competitive recognition, and residual-driven structural growth. Its central research direction is the co-evolution of knowledge, search structures, and search methods, including individual and collective discoverability and anticipatory preparation for future computation. The repository provides conceptual papers, computational specifications, illustrative examples, extensions, and a research validation roadmap for Collective Learning. Engineering benefits and biological or evolutionary explanations remain subject to independent validation.</p><p>The initial v0.1.0 release is a research and specification artifact, not a production search engine or a validated model of the brain. It includes six core papers, four specifications, five illustrative examples, four extensions, and six research documents. Proposed conformance checks and comparative experiments are not represented as completed validation.</p><p>GPT-Obot denotes AI collaboration credit. The project invites independent replication, counterexamples, stronger baselines, and incremental research relays.</p>",
+  "creators": [
+    {
+      "name": "Tan, Sizhe"
+    },
+    {
+      "name": "GPT-Obot"
+    }
+  ],
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Structural Intelligence",
+    "Mountain-Echo Search",
+    "Associative Localization",
+    "Shared Triggering",
+    "In-Place Computing",
+    "Discoverability Intelligence",
+    "Collective Discoverability",
+    "Anticipatory Structural Intelligence",
+    "Triple Co-Evolution",
+    "Method Learning",
+    "Brain-Inspired Computing",
+    "Collective Learning",
+    "Residual-Driven Growth"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
