@@ -24,8 +24,7 @@ Make knowledge easier to find.
 Let knowledge learn how to be found.
 Let search intelligence grow with knowledge.
 
-Repository (planned release location):
-https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence
+Repository: https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence
 
 License: Apache-2.0
 DOI and formal publication date: pending registration and release.

@@ -18,7 +18,7 @@ MUST, SHOULD and MAY denote proposed requirements, recommendations and options. 
 
 ![Cross-plane evidence, residual and relay](../figures/Fig-003-Cross-Plane-Evidence-Residual-and-Relay.png)
 
-*Figure 3 (planned). Independently computed outputs enter an alignment gate. Comparable outputs may produce a residual; unresolved outputs produce explicit leftovers. Typed relay may initiate another computation, subject to authority, provenance and resource constraints. Feedback is bounded and does not create independent evidence by repetition.*
+*Figure 3. Independently computed outputs enter an alignment gate. Comparable outputs may produce a residual; unresolved outputs produce explicit leftovers. Typed relay may initiate another computation, subject to authority, provenance and resource constraints. Feedback is bounded and does not create independent evidence by repetition.*
 
 ```mermaid
 flowchart TD

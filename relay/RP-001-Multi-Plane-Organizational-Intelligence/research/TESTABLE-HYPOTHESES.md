@@ -238,8 +238,8 @@ EXT-001 motivates functional hypotheses about shared triggering, local computati
 - [SPEC-002 — Interfaces](../specs/SPEC-002-Native-Object-and-Plane-Interfaces.md)
 - [SPEC-003 — Evidence, residual and relay](../specs/SPEC-003-Cross-Plane-Evidence-Residual-and-Relay.md)
 - [SPEC-004 — Discovery and evolution](../specs/SPEC-004-Plane-Discovery-and-Constrained-Evolution.md)
-- [Open residuals and relay](OPEN-RESIDUALS-AND-RELAY.md) (planned companion)
-- [MVP validation roadmap](MVP-VALIDATION-ROADMAP.md) (planned companion)
+- [Open residuals and relay](OPEN-RESIDUALS-AND-RELAY.md) 
+- [MVP validation roadmap](MVP-VALIDATION-ROADMAP.md) 
 
 A valuable relay contribution may be a stronger baseline, a smaller counterexample, a more discriminating probe, an independently implemented adapter, or a negative result that narrows the applicable workload region. Update the evidence ledger only with traceable results and explicit scope. Do not promote a hypothesis merely because a related fixture passes.
 

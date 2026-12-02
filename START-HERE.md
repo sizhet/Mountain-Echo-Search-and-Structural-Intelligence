@@ -163,6 +163,4 @@ Keep observations separate from interpretations. Preserve unsuccessful trials. U
 - [OPEN-QUESTIONS](research/OPEN-QUESTIONS.md): addressable residuals and low-cost probes.
 - [VALIDATION-ROADMAP](research/VALIDATION-ROADMAP.md): staged engineering execution.
 
-This guide uses the planned v0.1.0 repository paths. During assembly, navigation and figure assets may still be pending; verify links against the final release tree. Figures are explanatory illustrations, and the specifications govern computational semantics.
-
 > Start with a familiar phenomenon. Locate one structural question. Build the smallest discriminating experiment. Let its evidence and residuals guide the next Relay.

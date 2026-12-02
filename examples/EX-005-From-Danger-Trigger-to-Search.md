@@ -252,5 +252,5 @@ The next useful Delta may be very small: a better gate, a failed transfer case, 
 -   [SPEC-002 --- Calling-Echo and Grouping Interfaces](../specs/SPEC-002-Calling-Echo-and-Grouping-Interfaces.md)
 -   [SPEC-004 --- In-Place Growth and Discoverability](../specs/SPEC-004-In-Place-Growth-and-Discoverability.md)
 -   [EX-004 --- A Method That Learns to Be Found](EX-004-A-Method-That-Learns-to-Be-Found.md)
--   [EXT-001 --- Shared Triggering and Function Tunnel Relay](../extensions/EXT-001-Shared-Triggering-and-Function-Tunnel-Relay.md) (planned)
--   [Validation Roadmap](../research/VALIDATION-ROADMAP.md) (planned)
+-   [EXT-001 --- Shared Triggering and Function Tunnel Relay](../extensions/EXT-001-Shared-Triggering-and-Function-Tunnel-Relay.md) 
+-   [Validation Roadmap](../research/VALIDATION-ROADMAP.md) 

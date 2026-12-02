@@ -294,8 +294,8 @@ A Fourier basis is mathematically precise; an associative or credit-risk plane n
 - [SPEC-002](../specs/SPEC-002-Native-Object-and-Plane-Interfaces.md): native authority and independent algorithms.
 - [SPEC-003](../specs/SPEC-003-Cross-Plane-Evidence-Residual-and-Relay.md): alignment, lineage and bounded relay.
 - [SPEC-004](../specs/SPEC-004-Plane-Discovery-and-Constrained-Evolution.md): candidate discovery and validation.
-- [EX-002](EX-002-Mountain-Echo-Search-as-a-Secondary-Organizational-Plane.md): localization by reorganization (planned).
-- [EX-003](EX-003-CDS-and-Cross-Plane-Credit-Risk-Revelation.md): external evidence and conditional comparison (planned).
+- [EX-002](EX-002-Mountain-Echo-Search-as-a-Secondary-Organizational-Plane.md): localization by reorganization.
+- [EX-003](EX-003-CDS-and-Cross-Plane-Credit-Risk-Revelation.md): external evidence and conditional comparison.
 
 For mathematical background, standard discrete-time signal-processing texts cover DFT conventions, spectral leakage, sampling and FFT algorithms. A foundational FFT reference is J. W. Cooley and J. W. Tukey, “An Algorithm for the Machine Calculation of Complex Fourier Series,” *Mathematics of Computation*, 19 (1965), 297–301, DOI: 10.1090/S0025-5718-1965-0178586-1. This is a background reference, not a systematic related-work review.
 

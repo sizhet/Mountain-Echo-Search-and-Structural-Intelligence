@@ -18,7 +18,7 @@ MUST, SHOULD and MAY express proposed requirements, recommendations and options.
 
 ![Multi-plane organizational architecture](../figures/Fig-001-Multi-Plane-Organizational-Architecture.png)
 
-*Figure 1 (planned). Native objects and heterogeneous planes are joined by explicit contracts, not by a mandatory physical layout.*
+*Figure 1. Native objects and heterogeneous planes are joined by explicit contracts, not by a mandatory physical layout.*
 
 | Responsibility | Native object side | Organizational plane side |
 |---|---|---|

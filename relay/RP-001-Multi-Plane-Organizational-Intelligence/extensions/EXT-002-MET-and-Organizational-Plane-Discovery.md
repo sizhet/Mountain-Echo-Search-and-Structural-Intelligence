@@ -114,7 +114,7 @@ The library is intentionally open. Conventional database design, feature enginee
 
 ![Learning and evolving organizational planes](../figures/Fig-004-Learning-and-Evolving-Organizational-Planes.png)
 
-*Figure 4 (planned). Discovery methods generate organizational proposals; CDE constrains exploration and publication; outcomes return to the learning library.*
+*Figure 4. Discovery methods generate organizational proposals; CDE constrains exploration and publication; outcomes return to the learning library.*
 
 ```mermaid
 flowchart TD

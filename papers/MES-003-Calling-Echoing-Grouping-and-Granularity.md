@@ -219,7 +219,7 @@ A digital implementation can demonstrate computational feasibility without estab
 
 A contributor need not implement the entire framework. A single controlled comparison of shared versus individual calling, a better group-update rule, a counterexample to early stopping, or a more effective alignment method can constitute a useful Relay. Preserve the experimental conditions, failures, resource costs, and remaining residuals so that others can build on the result.
 
-Related planned specifications and labs:
+Related specifications and labs:
 
 - [SPEC-001 — Minimal Mountain-Echo Kernel](../specs/SPEC-001-Minimal-Mountain-Echo-Kernel.md)
 - [SPEC-002 — Calling-Echo and Grouping Interfaces](../specs/SPEC-002-Calling-Echo-and-Grouping-Interfaces.md)

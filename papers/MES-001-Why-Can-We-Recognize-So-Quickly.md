@@ -168,4 +168,3 @@ The guiding idea is simple:
 
 ---
 
-*Part of the MES-SI v0.1.0 research Relay Piece. Companion documents and figures are planned repository assets; links become active when those assets are installed at their designated paths. Intended repository license: Apache-2.0.*

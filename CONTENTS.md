@@ -12,23 +12,23 @@ This is the repository-wide address map. For a guided introduction, begin with [
 
 The repository investigates one-to-many recognition through perspective-triggered associative localization, local evidence computing and growing discoverability. Its broader question is how knowledge, search structures and search methods can evolve together. Brain-inspired constraints expand the computational design space; they do not establish biological mechanisms.
 
-The 25 core research documents are organized into five families. Navigation, figures and publication assets support those documents. Planned assets are explicitly marked below; their paths are targets for repository assembly, not assertions that the files have already been published.
+The 25 core research documents are organized into five families. Navigation, figures and publication assets support those documents. 
 
 ## 2. Root navigation and governance
 
-| Document | Responsibility | Assembly status |
-|---|---|---|
-| [README.md](README.md) | Public introduction, motivation, architecture and research boundaries | Draft available |
-| [START-HERE.md](START-HERE.md) | Audience-specific reading paths and first Relay | Draft available |
-| [CONTENTS.md](CONTENTS.md) | Repository-wide document address map | This document |
-| [GLOSSARY.md](GLOSSARY.md) | Canonical vocabulary and distinctions | Planned |
-| [FIGURE-INDEX.md](FIGURE-INDEX.md) | Figure mapping, captions and insertion guidance | Planned |
-| [RELAY-INVITATION.md](RELAY-INVITATION.md) | Small, independent contribution opportunities | Planned |
-| [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) | Longer-horizon research and capability transfer | Planned |
-| [CHANGELOG.md](CHANGELOG.md) | Versioned changes and known limitations | Planned |
-| [CITATION.cff](CITATION.cff) | Citation metadata | Planned |
-| [.zenodo.json](.zenodo.json) | Archive metadata | Planned |
-| [LICENSE](LICENSE) | Intended Apache-2.0 license text | Verify before release |
+| Document | Responsibility | 
+|---|---|
+| [README.md](README.md) | Public introduction, motivation, architecture and research boundaries | 
+| [START-HERE.md](START-HERE.md) | Audience-specific reading paths and first Relay | 
+| [CONTENTS.md](CONTENTS.md) | Repository-wide document address map | 
+| [GLOSSARY.md](GLOSSARY.md) | Canonical vocabulary and distinctions | I
+| [FIGURE-INDEX.md](FIGURE-INDEX.md) | Figure mapping, captions and insertion guidance | 
+| [RELAY-INVITATION.md](RELAY-INVITATION.md) | Small, independent contribution opportunities | 
+| [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) | Longer-horizon research and capability transfer |
+| [CHANGELOG.md](CHANGELOG.md) | Versioned changes and known limitations | 
+| [CITATION.cff](CITATION.cff) | Citation metadata | 
+| [.zenodo.json](.zenodo.json) | Archive metadata | 
+| [LICENSE](LICENSE) | Intended Apache-2.0 license text | 
 
 ## 3. Core papers (`papers/`)
 
@@ -90,9 +90,7 @@ The registries are complementary, not interchangeable: a structural definition i
 
 ## 8. Figure assets (`figures/`)
 
-The following eight names are the **planned canonical figure slots**. Generated drafts require selection, semantic correction, naming and size verification before publication. In particular, IR means information representation here, not inverted retrieval; the project name is Mountain-Echo Search and Structural Intelligence. Illustrations must distinguish proposed benefits from measured outcomes.
-
-| Planned file | Intended subject | Primary insertion target |
+| Figure | Intended subject | Primary insertion target |
 |---|---|---|
 | [Fig-001-The-Mountain-Echo-Metaphor.png](figures/Fig-001-The-Mountain-Echo-Metaphor.png) | Calls across a landscape and selective echoes | MES-001 |
 | [Fig-002-Vertical-IRs-and-Horizontal-Links.png](figures/Fig-002-Vertical-IRs-and-Horizontal-Links.png) | Vertical IR trees and cross-tree perspective associations | MES-002 |
@@ -103,11 +101,11 @@ The following eight names are the **planned canonical figure slots**. Generated 
 | [Fig-007-Triple-Co-Evolution.png](figures/Fig-007-Triple-Co-Evolution.png) | Knowledge, search structure and search method co-evolution | MES-005 |
 | [Fig-008-From-Danger-Triggering-to-Search.png](figures/Fig-008-From-Danger-Triggering-to-Search.png) | Candidate functional and evolutionary Relay, not established history | MES-006 |
 
-See the planned [FIGURE-INDEX.md](FIGURE-INDEX.md) for final captions and insertion instructions. Target size: less than 300 KB per PNG, subject to legibility.
+See [FIGURE-INDEX.md](FIGURE-INDEX.md) for final captions and insertion instructions. Target size: less than 300 KB per PNG, subject to legibility.
 
 ## 9. Relay and publication assets
 
-| Planned document | Responsibility |
+| Document | Responsibility |
 |---|---|
 | [relay/README.md](relay/README.md) | Entry point for independently scoped future Relay Pieces |
 | [release/GitHub-Release-Notes-v0.1.0.md](release/GitHub-Release-Notes-v0.1.0.md) | Release scope, contents and limitations |
@@ -141,7 +139,7 @@ No DOI or publication date is assigned by this index. Verify citation metadata, 
 | Research | 6 |
 | **Total core research documents** | **25** |
 
-The planned release additionally contains 11 root files (including this index and LICENSE), eight canonical figures, one Relay entry and three release assets: 48 files in the initial layout, excluding any later validation assets or repository-service files.
+The release additionally contains 11 root files (including this index and LICENSE), eight canonical figures, one Relay entry and three release assets: 48 files in the initial layout, excluding any later validation assets or repository-service files.
 
 Before publication:
 

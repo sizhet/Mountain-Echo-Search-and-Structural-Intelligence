@@ -18,7 +18,7 @@ MUST, SHOULD and MAY denote proposed requirements, recommendations and options. 
 
 ![Learning and evolving organizational planes](../figures/Fig-004-Learning-and-Evolving-Organizational-Planes.png)
 
-*Figure 4 (planned). Organizational residuals initiate MET-style proposals; bounded probes and CDE-style validation determine whether a candidate is committed, rejected or deferred. Monitoring feeds subsequent evolution. No proposal is automatically authorized to alter native state.*
+*Figure 4. Organizational residuals initiate MET-style proposals; bounded probes and CDE-style validation determine whether a candidate is committed, rejected or deferred. Monitoring feeds subsequent evolution. No proposal is automatically authorized to alter native state.*
 
 ```mermaid
 flowchart TD

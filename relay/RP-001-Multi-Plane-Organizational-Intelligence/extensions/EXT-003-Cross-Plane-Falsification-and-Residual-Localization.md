@@ -77,7 +77,7 @@ Localization is a search over candidate explanations. A useful initial partition
 
 ![Cross-plane evidence, residual and relay](../figures/Fig-003-Cross-Plane-Evidence-Residual-and-Relay.png)
 
-*Figure 3 (planned): independently organized outputs enter a semantic comparison gate. Typed residuals or explicit leftovers can initiate bounded investigations and further computation.*
+*Figure 3: independently organized outputs enter a semantic comparison gate. Typed residuals or explicit leftovers can initiate bounded investigations and further computation.*
 
 The following loop is proposed as a research-level orchestration policy over SPEC-003:
 
@@ -256,8 +256,8 @@ Multi-plane intelligence becomes more useful when organizational planes can reve
 - [SPEC-004 — Plane Discovery and Constrained Evolution](../specs/SPEC-004-Plane-Discovery-and-Constrained-Evolution.md)
 - [EXT-001 — Brain-Inspired Computing](EXT-001-Multi-Plane-Intelligence-and-Brain-Inspired-Computing.md)
 - [EXT-002 — MET and Organizational Plane Discovery](EXT-002-MET-and-Organizational-Plane-Discovery.md)
-- [EXT-004 — CDE and the Evolution of Organizational Planes](EXT-004-CDE-and-the-Evolution-of-Organizational-Planes.md) (planned)
-- [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md) (planned)
-- [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md) (planned)
+- [EXT-004 — CDE and the Evolution of Organizational Planes](EXT-004-CDE-and-the-Evolution-of-Organizational-Planes.md) 
+- [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md) 
+- [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md) 
 
 This extension is non-normative. It does not change the four core specifications or certify their implementation. CEVI and DGML-IFL are conceptual research connections; interoperability remains to be demonstrated.

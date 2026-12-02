@@ -69,7 +69,7 @@ Preserve identity where the declared identity policy permits it; publish new rev
 
 ![Learning and evolving organizational planes](../figures/Fig-004-Learning-and-Evolving-Organizational-Planes.png)
 
-*Figure 4 (planned): organizational discovery, bounded exploration, validation, publication and monitoring.*
+*Figure 4: organizational discovery, bounded exploration, validation, publication and monitoring.*
 
 One possible architecture uses an inner search for task solutions and an outer search for organizational configurations. Let A(P,N,q) be the task computation for query q under plane population P and native snapshot N. An outer evaluator compares the quality and cost of A across candidate populations. This is not a requirement to exhaustively solve every inner problem before exploring a new plane. Low-cost probes, valid bounds and partial results can guide the outer search.
 
@@ -260,4 +260,4 @@ The proposed extension of CDE is from solution-state exploration to exploration 
 - [EXT-001 — Multi-Plane Intelligence and Brain-Inspired Computing](EXT-001-Multi-Plane-Intelligence-and-Brain-Inspired-Computing.md)
 - [EXT-002 — MET and Organizational Plane Discovery](EXT-002-MET-and-Organizational-Plane-Discovery.md)
 - [EXT-003 — Cross-Plane Falsification and Residual Localization](EXT-003-Cross-Plane-Falsification-and-Residual-Localization.md)
-- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) (planned)
+- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) 

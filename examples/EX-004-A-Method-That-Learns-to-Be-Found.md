@@ -243,4 +243,4 @@ A retrieval engineer can replace the central scan with an optimized index. An Ag
 -   [MES-005 --- Growing Search Intelligence](../papers/MES-005-Growing-Search-Intelligence.md)
 -   [SPEC-004 --- In-Place Growth and Discoverability](../specs/SPEC-004-In-Place-Growth-and-Discoverability.md)
 -   [EX-003 --- Individual versus Group Calling](EX-003-Individual-versus-Group-Calling.md)
--   [EXT-002 --- Mountain-Echo Search for Method Learning](../extensions/EXT-002-Mountain-Echo-Search-for-Method-Learning.md) (planned)
+-   [EXT-002 --- Mountain-Echo Search for Method Learning](../extensions/EXT-002-Mountain-Echo-Search-for-Method-Learning.md) 

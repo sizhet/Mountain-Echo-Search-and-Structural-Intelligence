@@ -300,8 +300,6 @@ Researchers can relay a single component: a path retrieval benchmark, an applica
 - [EXT-001 — Shared Triggering and Function Tunnel Relay](EXT-001-Shared-Triggering-and-Function-Tunnel-Relay.md)
 - [Validation roadmap](../research/VALIDATION-ROADMAP.md)
 
-Figure and roadmap links follow the planned repository layout and may remain unresolved until those assets are added.
-
 ## Closing principle
 
 > Let methods learn how to solve problems. Let them learn how to be found. Let the system learn better methods of finding them. Validate each improvement separately, and let the three grow together.

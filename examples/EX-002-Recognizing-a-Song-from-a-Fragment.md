@@ -245,5 +245,5 @@ A reader need not accept the entire SI framework to contribute. Implement one ba
 - [MES-003 — Calling, Echoing, Grouping, and Granularity](../papers/MES-003-Calling-Echoing-Grouping-and-Granularity.md)
 - [MES-005 — Growing Search Intelligence](../papers/MES-005-Growing-Search-Intelligence.md)
 - [SPEC-001 — Minimal Mountain-Echo Kernel](../specs/SPEC-001-Minimal-Mountain-Echo-Kernel.md)
-- [EX-003 — Individual versus Group Calling](EX-003-Individual-versus-Group-Calling.md) (planned)
-- [Validation Roadmap](../research/VALIDATION-ROADMAP.md) (planned)
+- [EX-003 — Individual versus Group Calling](EX-003-Individual-versus-Group-Calling.md) 
+- [Validation Roadmap](../research/VALIDATION-ROADMAP.md) 
