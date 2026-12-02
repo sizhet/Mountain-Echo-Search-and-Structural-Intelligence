@@ -263,7 +263,7 @@ A narrower claim may survive even when the broader one fails. For example, share
 
 The brain-inspired perspective in this article is a method for generating alternative computational designs. It asks whether memory, activation, local processing, and learning can be organized differently from the familiar separation between passive data and active algorithms.
 
-Associative memory, spreading activation, neural convergence and divergence, recurrent processing, and event-driven computation are relevant established research areas. The present article does not establish priority over them, and a systematic literature review is still needed. See the planned [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md).
+Associative memory, spreading activation, neural convergence and divergence, recurrent processing, and event-driven computation are relevant established research areas. The present article does not establish priority over them, and a systematic literature review is still needed. See [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md).
 
 In-place computation here means locating some computation with the knowledge structure that participates in it. It does not mean that biological computation is entirely local or that digital communication can be eliminated. Shared triggering similarly describes a logical interface, not a guarantee of constant physical work.
 

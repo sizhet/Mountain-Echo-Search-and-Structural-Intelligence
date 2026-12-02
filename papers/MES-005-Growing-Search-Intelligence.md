@@ -237,5 +237,3 @@ The proposed answer is a testable architectural direction, not a demonstrated ad
 - [EXT-004 — Search Structures That Prepare for the Future](../extensions/EXT-004-Search-Structures-That-Prepare-for-the-Future.md)
 - [Validation Roadmap](../research/VALIDATION-ROADMAP.md)
 - [Relay Invitation](../RELAY-INVITATION.md)
-
-*Companion links and figure references follow the planned v0.1.0 repository layout and may remain unresolved until the corresponding assets are added.*

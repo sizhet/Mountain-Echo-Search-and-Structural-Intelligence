@@ -233,7 +233,7 @@ A database engineer can test whether adaptive indexing already captures the prop
 
 Each contribution can stand independently. It is unnecessary to accept the entire MES-SI framework to test one useful hypothesis.
 
-Related planned documents:
+Related documents:
 
 - [MES-005 — Growing Search Intelligence](MES-005-Growing-Search-Intelligence.md)
 - [SPEC-004 — In-Place Growth and Discoverability](../specs/SPEC-004-In-Place-Growth-and-Discoverability.md)
