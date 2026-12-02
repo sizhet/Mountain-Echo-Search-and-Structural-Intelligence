@@ -14,8 +14,6 @@ The mountain-echo metaphor is not a prescription for a linked list, broadcast ne
 
 ![Multi-plane organizational architecture](../figures/Fig-001-Multi-Plane-Organizational-Architecture.png)
 
-*Planned figure: the native population and its independent organizational planes.*
-
 ## 2. Research contract
 
 This lab addresses MPOI-SD-001 through SD-004 and hypotheses H-002 and H-003. It is a small K0 fixture, with evidence lineage requirements motivated by K1. It is not a complete implementation of either profile.

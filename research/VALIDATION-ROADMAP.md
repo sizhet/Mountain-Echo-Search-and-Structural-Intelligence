@@ -232,7 +232,7 @@ remaining_residuals: []
 next_relay: null
 ```
 
-Null values are deliberate placeholders, not evidence. Each completed run should include the exact invocation, environment, raw outputs, deviations, negative results and a reproducible minimal counterexample when applicable. Update the claims ledger with scoped evidence rather than replacing earlier evidence. Link open questions and the planned [Structural Claims Registry](STRUCTURAL-CLAIMS-REGISTRY.md). A Relay contributor may deliver a single oracle test, strong baseline, counterexample, adapter or specialist review without implementing the full framework.
+Null values are deliberate placeholders, not evidence. Each completed run should include the exact invocation, environment, raw outputs, deviations, negative results and a reproducible minimal counterexample when applicable. Update the claims ledger with scoped evidence rather than replacing earlier evidence. Link open questions and [Structural Claims Registry](STRUCTURAL-CLAIMS-REGISTRY.md). A Relay contributor may deliver a single oracle test, strong baseline, counterexample, adapter or specialist review without implementing the full framework.
 
 ## 13. First recommended implementation slice
 
@@ -247,6 +247,6 @@ This is the shortest proposed route to a discriminating MES-specific engineering
 
 ## 14. Explicit leftovers
 
-The roadmap does not solve perspective identity discovery, association bootstrap, learned grouping credit assignment, physical locality, autonomous MET, or biological evolutionary inference. The first kernel assumes explicit perspective IDs; later experiments must remove that assumption and charge the resulting localization cost (OQ-001–003). Proposed workload scales, effort allocations and stage gates are adjustable research choices. No new implementation, benchmark or independent replication is reported in this document. Figure and registry links refer to planned repository assets.
+The roadmap does not solve perspective identity discovery, association bootstrap, learned grouping credit assignment, physical locality, autonomous MET, or biological evolutionary inference. The first kernel assumes explicit perspective IDs; later experiments must remove that assumption and charge the resulting localization cost (OQ-001–003). Proposed workload scales, effort allocations and stage gates are adjustable research choices. No new implementation, benchmark or independent replication is reported in this document. Figure and registry links refer to repository assets.
 
 > Build the smallest discriminating experiment. Let conformance govern runtime. Let strong baselines govern claims. Let residuals govern the next Relay.

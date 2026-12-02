@@ -136,7 +136,7 @@ The trial gate sequence is `[False, False, True]`: SPLIT alone and REWIRE_RELAY 
 
 ## 6. Hypothesis-to-evidence bridge
 
-The following table is a bridge to the planned [TESTABLE-HYPOTHESES](TESTABLE-HYPOTHESES.md), not a replacement for preregistered experiments.
+The following table is a bridge to [TESTABLE-HYPOTHESES](TESTABLE-HYPOTHESES.md), not a replacement for preregistered experiments.
 
 | Hypothesis | Current evidence | Required next test / disconfirming outcome |
 |---|---|---|
@@ -203,7 +203,7 @@ This is a non-normative research ledger schema. It supplements rather than repla
 
 The most immediate gaps are a shared executable kernel, systematic conformance mapping, strong baseline comparisons, realistic lifecycle cost measurements, independent evidence calibration, asynchronous relay behavior, method adaptation trials and open-ended plane generation. Biological questions require independent neuroscience evidence and are not resolved by software demonstrations.
 
-Prioritize K0 native preservation and replacement tests, then K1 alignment and lineage tests, then K2 bounded publication and recovery. The planned [MVP validation roadmap](MVP-VALIDATION-ROADMAP.md) should define gates and artifacts for each stage. The planned [open residuals and relay register](OPEN-RESIDUALS-AND-RELAY.md) should retain unresolved issues with owners or invitation scopes rather than implying that every gap has an implementation solution.
+Prioritize K0 native preservation and replacement tests, then K1 alignment and lineage tests, then K2 bounded publication and recovery. [MVP validation roadmap](MVP-VALIDATION-ROADMAP.md) should define gates and artifacts for each stage. [open residuals and relay register](OPEN-RESIDUALS-AND-RELAY.md) should retain unresolved issues with owners or invitation scopes rather than implying that every gap has an implementation solution.
 
 ## 11. Research conclusion
 

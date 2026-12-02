@@ -163,7 +163,7 @@ The guiding idea is simple:
 - [MES-005 — Growing Search Intelligence](MES-005-Growing-Search-Intelligence.md): knowledge, structure, and method co-evolution.
 - [MES-006 — From Danger Triggering to Generalized Search](MES-006-From-Danger-Triggering-to-Generalized-Search.md): evolutionary hypotheses and alternatives.
 - [EX-001 — Recognizing an Animal](../examples/EX-001-Recognizing-an-Animal.md): proposed introductory lab.
-- [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md) and [Validation Roadmap](../research/VALIDATION-ROADMAP.md): planned comparative research.
+- [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md) and [Validation Roadmap](../research/VALIDATION-ROADMAP.md): comparative research.
 - [Relay Invitation](../RELAY-INVITATION.md): participation and contribution pathways.
 
 ---

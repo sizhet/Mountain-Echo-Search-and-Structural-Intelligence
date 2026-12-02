@@ -33,8 +33,6 @@ The observations below are qualitative motivations, not a systematic review of n
 
 ![Multi-plane organizational architecture](../figures/Fig-001-Multi-Plane-Organizational-Architecture.png)
 
-*Planned Figure 1: persistent native objects participate in multiple computational organizations with explicit interfaces.*
-
 | Level | Engineering responsibility | Brain-inspired question |
 |---|---|---|
 | Native Object Intelligence | Persistent identity, local representation, computation and learning | How can accumulated knowledge remain available across changing tasks? |
@@ -134,8 +132,6 @@ An object or plane may propose a new membership or a future access path. It must
 
 ![Learning and evolving organizational planes](../figures/Fig-004-Learning-and-Evolving-Organizational-Planes.png)
 
-*Planned Figure 4: residual-driven candidate generation, bounded exploration, validation, commitment and monitoring.*
-
 ## 8. MET–CDE: learning how to organize computation
 
 The organizational learning loop follows [SPEC-004](../specs/SPEC-004-Plane-Discovery-and-Constrained-Evolution.md). MET proposes candidate methods and organizational changes; CDE governs exploration and commitment of versioned deltas. The permitted candidate changes include CREATE, REORGANIZE, REPLACE_ALGORITHM, SPLIT, MERGE, REWIRE_RELAY, RETIRE and RESTORE.
@@ -212,8 +208,6 @@ Further reading within this Relay Piece:
 - [EXT-002 — MET and Organizational Plane Discovery](EXT-002-MET-and-Organizational-Plane-Discovery.md): learning candidate organizations.
 - [EXT-003 — Cross-Plane Falsification](EXT-003-Cross-Plane-Falsification-and-Residual-Localization.md): evidence and discrepancy governance.
 - [EXT-004 — CDE and Plane Evolution](EXT-004-CDE-and-the-Evolution-of-Organizational-Planes.md): constrained structural change.
-
-The last three extension links and figure references are planned repository assets. This text introduces candidate research directions, not additional mandatory conformance requirements.
 
 ## Conclusion
 

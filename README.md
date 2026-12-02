@@ -224,7 +224,7 @@ Mountain-Echo-Search-and-Structural-Intelligence/
 ├── examples/     # Five synthetic teaching labs
 ├── extensions/   # Four candidate research relays
 ├── research/     # Six research governance documents
-├── figures/      # Eight planned canonical illustrations
+├── figures/      # Eight canonical illustrations
 ├── relay/        # Incremental Relay Pieces
 └── release/      # Release notes and ResearchGate materials
 ```

@@ -176,6 +176,6 @@ The principal unresolved issues are fair equivalence with optimized distributed 
 
 Independent researchers can take one hypothesis, implement one comparator, reproduce one fixture or contribute one counterexample without adopting the entire SI framework. A negative result that identifies the boundary of useful grouping or growth is a successful Relay contribution.
 
-Related documents: [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Open Questions](OPEN-QUESTIONS.md), [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md), [Validation Roadmap](VALIDATION-ROADMAP.md), [Structural Claims Registry](STRUCTURAL-CLAIMS-REGISTRY.md). Links to subsequent planned research files are reserved for repository completion.
+Related documents: [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Open Questions](OPEN-QUESTIONS.md), [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md), [Validation Roadmap](VALIDATION-ROADMAP.md), [Structural Claims Registry](STRUCTURAL-CLAIMS-REGISTRY.md). Links to subsequent research files are reserved for repository completion.
 
 > Let the brain inspire the question. Let the specification constrain the experiment. Let the evidence decide the answer. Let the residual open the next Relay.

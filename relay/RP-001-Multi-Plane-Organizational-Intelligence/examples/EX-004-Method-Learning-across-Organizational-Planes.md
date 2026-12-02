@@ -60,8 +60,6 @@ P0 is the native method population. Each plane uses references to P0 at a pinned
 
 ![Multi-plane organizational architecture](../figures/Fig-001-Multi-Plane-Organizational-Architecture.png)
 
-*Planned Figure 1. The same native population can support multiple organizations without a mandatory common internal algorithm.*
-
 The path plane preserves order: a method that tests before splitting is not automatically equivalent to one that splits before testing. The prerequisite plane treats an absent capability as not established; it does not infer that the capability is impossible. A missing descriptor must be represented as unknown in a real implementation rather than silently converted to an empty requirement set.
 
 ## 5. Three transfer queries
@@ -212,8 +210,6 @@ A path plane may itself be a candidate organizational discovery. This example su
 
 ![Learning and evolving organizational planes](../figures/Fig-004-Learning-and-Evolving-Organizational-Planes.png)
 
-*Planned Figure 4. Residual-driven candidate generation and constrained validation of organizational planes.*
-
 ## 11. Counterexamples and research boundaries
 
 Exact path equality can miss semantically equivalent paths with different step granularity. Conversely, coarse path equality can admit methods whose operators have incompatible meanings. Prerequisite tags can be incomplete, stale or incorrectly inferred. A residual label can group unrelated causal mechanisms. A frequently reused method can dominate retrieval feedback and suppress less explored alternatives. The fixture intentionally avoids these complexities; none is solved by adding more indexes alone.
@@ -241,7 +237,7 @@ Brain-inspired motivation: humans sometimes retrieve a technique through an anal
 | ML13 | Learned descriptor improves unseen-task retrieval | Pending |
 | ML14 | Lifecycle benefit versus competitive baselines | Pending |
 
-The executed checks concern the embedded fixture only; they do not certify SPEC-001 through SPEC-004. The planned figures and companion documents are forward references in the RP-001 directory structure.
+The executed checks concern the embedded fixture only; they do not certify SPEC-001 through SPEC-004. The figures and companion documents are forward references in the RP-001 directory structure.
 
 ## 13. Relay and next steps
 

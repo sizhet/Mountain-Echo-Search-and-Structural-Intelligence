@@ -16,8 +16,6 @@ The research initiator supplied the Groundbrkr article [Mark to Swap: How the Ma
 
 ![Three paths to organizational intelligence](../figures/Fig-002-Three-Paths-to-Organizational-Intelligence.png)
 
-*Planned Figure 2. Transformation, associative localization and alternative evidence reveal different computational opportunities.*
-
 ## 2. Research contract
 
 The fixture targets MPOI-SD-006, SD-007 and SD-008, and hypotheses H-004 through H-006 in the [core paper](../RP-001-Beyond-Mountain-Echo-Search.md). It exercises a restricted synchronous K1 workflow; it does not implement the complete K1 runtime.
@@ -117,8 +115,6 @@ The claim that revenue growth alone is sufficient to exclude credit investigatio
 ## 7. Cross-plane computational relay
 
 ![Cross-plane evidence, residual and relay](../figures/Fig-003-Cross-Plane-Evidence-Residual-and-Relay.png)
-
-*Planned Figure 3. Alignment precedes residual generation; a bounded relay carries the result into a distinct computation.*
 
 The comparison plane emits a RESIDUAL payload to a localization operation. The capital plane returns typed contract references. A subsequent OUTPUT relay carries the conditional probability scenario and the guarantee reference to P5. All operations are READ_ONLY, tied to S0, with a shared finite budget. No relay authorizes modification of an issuer, contract or rating.
 
@@ -298,6 +294,6 @@ The next research step is not to declare a credit market more intelligent than a
 
 The financial example also suggests a general pattern for other domains: a production plane, a quality plane and a maintenance plane may expose different aspects of the same machine; a clinical observation plane and a laboratory plane may disagree without either being automatically wrong. The transferable structure is identity alignment, evidence provenance, conditional comparison, localization and bounded relay, not the financial formula or its threshold.
 
-Continue with [EX-004 — Method Learning across Organizational Planes](EX-004-Method-Learning-across-Organizational-Planes.md), where the organization of a method library becomes the object of learning. Preserve the unresolved empirical questions for [OPEN-RESIDUALS-AND-RELAY](../research/OPEN-RESIDUALS-AND-RELAY.md) and the planned baseline experiments for [MVP-VALIDATION-ROADMAP](../research/MVP-VALIDATION-ROADMAP.md).
+Continue with [EX-004 — Method Learning across Organizational Planes](EX-004-Method-Learning-across-Organizational-Planes.md), where the organization of a method library becomes the object of learning. Preserve the unresolved empirical questions for [OPEN-RESIDUALS-AND-RELAY](../research/OPEN-RESIDUALS-AND-RELAY.md) and the baseline experiments for [MVP-VALIDATION-ROADMAP](../research/MVP-VALIDATION-ROADMAP.md).
 
 > Preserve the perspectives. Align before comparing. Let discrepancies guide investigation, not manufacture certainty.

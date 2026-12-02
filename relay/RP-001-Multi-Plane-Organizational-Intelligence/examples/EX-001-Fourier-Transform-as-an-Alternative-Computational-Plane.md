@@ -64,7 +64,7 @@ flowchart LR
 
 The frequency plane is a derived organizational plane, not an additional sensor. Its coordinates organize the same finite signal by sinusoidal basis components. Its algorithms may be independently replaced while preserving declared output semantics. Time-domain algorithms remain available and may be superior for other questions.
 
-The broader three-path comparison is illustrated in the planned [Fig-002](../figures/Fig-002-Three-Paths-to-Organizational-Intelligence.png). This reference is forward-looking until the figure is generated.
+The broader three-path comparison is illustrated in [Fig-002](../figures/Fig-002-Three-Paths-to-Organizational-Intelligence.png). This reference is forward-looking until the figure is generated.
 
 ## 4. Mathematical contract and oracle
 

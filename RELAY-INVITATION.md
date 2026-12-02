@@ -152,7 +152,7 @@ Include seeds, software versions, dataset provenance and environment details whe
 
 The intended repository is [Mountain-Echo-Search-and-Structural-Intelligence](https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence). When public contribution facilities are available, use an issue for a question, counterexample or proposal, and a pull request for a concrete change. An independent repository, paper or research note citing the relevant release and identifiers is equally welcome.
 
-For a small textual correction, a direct patch is sufficient. For a larger independent investigation, a self-contained Relay Piece with its own README, evidence, residuals and reproducible assets may be preferable. See [relay/README.md](relay/README.md) for the planned relay organization.
+For a small textual correction, a direct patch is sufficient. For a larger independent investigation, a self-contained Relay Piece with its own README, evidence, residuals and reproducible assets may be preferable. See [relay/README.md](relay/README.md) for the relay organization.
 
 The intended repository license is Apache-2.0; consult the actual [LICENSE](LICENSE) and applicable third-party terms. Cite the release using [CITATION.cff](CITATION.cff) once available. No DOI is asserted here before registration. Contributors should receive appropriate attribution for their own work; citation and licensing do not imply endorsement or automatic coauthorship.
 

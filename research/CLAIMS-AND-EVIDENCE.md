@@ -195,7 +195,7 @@ The most important immediate residual is the optimized inverted-index comparison
 
 Perspective identity discovery, bootstrap of association networks, composite alignment, physical locality, memory pressure, inhibition and forgetting remain open. The biological program is independent of the engineering program: an engineering success neither proves neural ancestry nor requires it.
 
-A contributor can relay one fixture replication, one counterexample, one optimized baseline, one corrected claim or one independently measured delta. Record what changed and which claim it bears on. The proposed companion documents are [TESTABLE-HYPOTHESES](TESTABLE-HYPOTHESES.md), [OPEN-QUESTIONS](OPEN-QUESTIONS.md), [BASELINES-AND-RELATED-WORK](BASELINES-AND-RELATED-WORK.md), [VALIDATION-ROADMAP](VALIDATION-ROADMAP.md) and [STRUCTURAL-CLAIMS-REGISTRY](STRUCTURAL-CLAIMS-REGISTRY.md). These are planned repository links until those files are added.
+A contributor can relay one fixture replication, one counterexample, one optimized baseline, one corrected claim or one independently measured delta. Record what changed and which claim it bears on. The proposed companion documents are [TESTABLE-HYPOTHESES](TESTABLE-HYPOTHESES.md), [OPEN-QUESTIONS](OPEN-QUESTIONS.md), [BASELINES-AND-RELATED-WORK](BASELINES-AND-RELATED-WORK.md), [VALIDATION-ROADMAP](VALIDATION-ROADMAP.md) and [STRUCTURAL-CLAIMS-REGISTRY](STRUCTURAL-CLAIMS-REGISTRY.md). 
 
 ## 11. Closing principle
 

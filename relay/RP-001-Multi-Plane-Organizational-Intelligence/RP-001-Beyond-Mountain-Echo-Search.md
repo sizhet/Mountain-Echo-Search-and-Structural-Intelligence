@@ -219,7 +219,7 @@ Shared danger triggering and function tunnels provide a possible functional rela
 
 ## 9. Bottom-up validation program
 
-The five planned examples form a progression from representation to organization learning.
+The five examples form a progression from representation to organization learning.
 
 | Example | Minimal experiment | Main controls |
 |---|---|---|
@@ -277,7 +277,7 @@ A resource-conscious sequence is to establish semantic conformance first, demons
 
 ## 12. Companion documents and reading path
 
-The following files constitute the planned RP-001 research package. Links are intentional forward references until the corresponding assets are generated.
+The following files constitute the RP-001 research package. Links are intentional forward references until the corresponding assets are generated.
 
 **Specifications:** [SPEC-001 Kernel](specs/SPEC-001-Organizational-Plane-Kernel.md), [SPEC-002 Interfaces](specs/SPEC-002-Native-Object-and-Plane-Interfaces.md), [SPEC-003 Evidence and Relay](specs/SPEC-003-Cross-Plane-Evidence-Residual-and-Relay.md), [SPEC-004 Evolution](specs/SPEC-004-Plane-Discovery-and-Constrained-Evolution.md).
 

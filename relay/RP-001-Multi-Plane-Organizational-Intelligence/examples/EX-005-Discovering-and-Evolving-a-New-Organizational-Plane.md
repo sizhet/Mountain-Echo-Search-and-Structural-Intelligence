@@ -25,8 +25,6 @@ This example emphasizes MPOI-SD-005 and SD-009 and hypotheses H-008 and H-009 in
 
 ![Learning and evolving organizational planes](../figures/Fig-004-Learning-and-Evolving-Organizational-Planes.png)
 
-*Planned Figure 4. A residual initiates discovery; validation, not proposal generation, authorizes a new organization.*
-
 ## 3. Native scheduling objects and the task contract
 
 Consider 64 pending jobs with immutable identifiers, resource classes A–D and priorities. A query requests the highest-priority eligible job in one class. Ties are resolved by smallest identifier. An empty class returns None. The experiment performs read-only dispatch recommendations, not actual dispatch or resource reservation. Native updates replace a job record in a new logical snapshot.

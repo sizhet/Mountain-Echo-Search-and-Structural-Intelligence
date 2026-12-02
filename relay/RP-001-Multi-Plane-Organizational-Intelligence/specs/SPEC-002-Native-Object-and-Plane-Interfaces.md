@@ -194,7 +194,7 @@ Use the SPEC-001 128-sample signal with frequencies 5 and 13. Project the sample
 
 ### 9.3 External-evidence plane: additional observations
 
-Use synthetic issuer A with a native financial snapshot and a separate dated market-spread observation. The plane maps the issuer identity and declares observation time, ingestion time, tenor, currency and model assumptions. The market observation is not a native financial-state update. A missing issuer mapping remains unresolved; a parent-company mapping cannot silently substitute for a subsidiary. Any implied credit-risk estimate is conditional on its model and is not a verified default probability. Cross-plane comparison is delegated to SPEC-003 and the planned [EX-003](../examples/EX-003-CDS-and-Cross-Plane-Credit-Risk-Revelation.md).
+Use synthetic issuer A with a native financial snapshot and a separate dated market-spread observation. The plane maps the issuer identity and declares observation time, ingestion time, tenor, currency and model assumptions. The market observation is not a native financial-state update. A missing issuer mapping remains unresolved; a parent-company mapping cannot silently substitute for a subsidiary. Any implied credit-risk estimate is conditional on its model and is not a verified default probability. Cross-plane comparison is delegated to SPEC-003 and [EX-003](../examples/EX-003-CDS-and-Cross-Plane-Credit-Risk-Revelation.md).
 
 ## 10. Conformance profiles and proposed checks
 
@@ -241,6 +241,6 @@ The engineering opportunity is to make native objects responsive while allowing 
 
 Open issues include automatic perspective discovery, mapping credit assignment, dynamic group construction, distributed snapshot cost, correlated responses, physical placement, concurrent native and plane evolution, and the economics of maintaining multiple projections. A contract can make these questions testable but cannot resolve them by definition.
 
-The next specification, [SPEC-003 — Cross-Plane Evidence, Residual and Relay](SPEC-003-Cross-Plane-Evidence-Residual-and-Relay.md), will define how typed outputs cross organizational boundaries, how comparability is established and how evidence dependence and feedback are governed. [SPEC-004](SPEC-004-Plane-Discovery-and-Constrained-Evolution.md) will govern the creation, validation, replacement and retirement of planes. The planned [EX-002](../examples/EX-002-Mountain-Echo-Search-as-a-Secondary-Organizational-Plane.md) provides the natural first implementation fixture for topology replacement.
+The next specification, [SPEC-003 — Cross-Plane Evidence, Residual and Relay](SPEC-003-Cross-Plane-Evidence-Residual-and-Relay.md), will define how typed outputs cross organizational boundaries, how comparability is established and how evidence dependence and feedback are governed. [SPEC-004](SPEC-004-Plane-Discovery-and-Constrained-Evolution.md) will govern the creation, validation, replacement and retirement of planes. [EX-002](../examples/EX-002-Mountain-Echo-Search-as-a-Secondary-Organizational-Plane.md) provides the natural first implementation fixture for topology replacement.
 
 **Preserve native authority. Standardize the boundary. Liberate the algorithms on both sides.**

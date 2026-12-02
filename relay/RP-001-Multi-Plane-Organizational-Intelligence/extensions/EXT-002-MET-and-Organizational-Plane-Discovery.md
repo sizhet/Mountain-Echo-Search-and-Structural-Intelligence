@@ -210,8 +210,8 @@ Contributors may relay a discovery episode, a failed proposal, a counterexample,
 - [SPEC-001](../specs/SPEC-001-Organizational-Plane-Kernel.md) and [SPEC-002](../specs/SPEC-002-Native-Object-and-Plane-Interfaces.md): native preservation and interface authority.
 - [SPEC-003](../specs/SPEC-003-Cross-Plane-Evidence-Residual-and-Relay.md) and [SPEC-004](../specs/SPEC-004-Plane-Discovery-and-Constrained-Evolution.md): evidence, discovery and constrained publication.
 - [EXT-001](EXT-001-Multi-Plane-Intelligence-and-Brain-Inspired-Computing.md): brain-inspired functional constraints.
-- [EXT-003](EXT-003-Cross-Plane-Falsification-and-Residual-Localization.md) and [EXT-004](EXT-004-CDE-and-the-Evolution-of-Organizational-Planes.md): planned companion extensions.
-- [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md), [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md), [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md) and [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md): planned governance assets.
+- [EXT-003](EXT-003-Cross-Plane-Falsification-and-Residual-Localization.md) and [EXT-004](EXT-004-CDE-and-the-Evolution-of-Organizational-Planes.md): companion extensions.
+- [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md), [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md), [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md) and [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md): governance assets.
 
 The deeper opportunity is to make the discovery of computational organizations a reusable learning capability. The object, the method, the organization and the discovery procedure can each evolve at their own rate, with explicit interfaces and independently validated changes.
 
