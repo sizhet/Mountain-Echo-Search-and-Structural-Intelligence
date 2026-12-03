@@ -27,6 +27,6 @@ Let search intelligence grow with knowledge.
 Repository: https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence
 
 License: Apache-2.0
-DOI and formal publication date: pending registration and release.
+DOI: 10.5281/zenodo.24801708
 
 Keywords: Mountain-Echo Search; Associative Localization; In-Place Computing; Shared Triggering; Discoverability Intelligence; Collective Discoverability; Anticipatory Structural Intelligence; Triple Co-Evolution; Method Learning; Brain-Inspired Computing; Structural Intelligence; Collective Learning; Residual-Driven Growth.

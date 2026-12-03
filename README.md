@@ -269,6 +269,8 @@ Suggested citation (before DOI assignment):
 
 Use [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json) for release metadata once finalized. No DOI is asserted here before assignment. See [CHANGELOG](CHANGELOG.md) and [release notes](release/GitHub-Release-Notes-v0.1.0.md). The intended license is Apache-2.0; verify the license file and third-party material permissions before publication.
 
+DOI: 10.5281/zenodo.24801708
+
 ---
 
 ## 📚 DBM-SI Series Navigation
