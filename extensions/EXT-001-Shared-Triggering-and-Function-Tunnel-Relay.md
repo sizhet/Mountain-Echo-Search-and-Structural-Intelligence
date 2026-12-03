@@ -60,7 +60,8 @@ Neither direction implies the other. A convergent trigger can be implemented wit
 
 ![Candidate relay from danger triggering to generalized search](../figures/Fig-008-From-Danger-Triggering-to-Search.png)
 
-*Figure 8. Functional relay hypothesis, not an established biological evolutionary timeline.*
+*Figure 8. A proposed functional relationship between convergent triggering and divergent associative activation. This is a conceptual diagram, not a reconstruction of biological ancestry.*
+*Hypothesized Functional Evolution — Not Established Biological History.*
 
 The useful Delta is not merely fan-in or fan-out. It is the ability to reuse accumulated local structures under different calling and response contracts while preserving context, evidence identity, and resource limits.
 

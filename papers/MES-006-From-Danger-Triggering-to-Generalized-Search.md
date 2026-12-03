@@ -80,6 +80,7 @@ Convergence and divergence are complementary. A shared trigger can activate a gr
 ![Conceptual relationship between shared triggering and generalized search](../figures/Fig-008-From-Danger-Triggering-to-Search.png)
 
 *Figure 8. A proposed functional relationship between convergent triggering and divergent associative activation. This is a conceptual diagram, not a reconstruction of biological ancestry.*
+*Hypothesized Functional Evolution — Not Established Biological History.*
 
 ## 4. From response readiness to recognition
 

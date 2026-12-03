@@ -15,6 +15,9 @@ This lab demonstrates that possibility in a small digital agent. All events and 
 
 ![From danger triggering to search](../figures/Fig-008-From-Danger-Triggering-to-Search.png)
 
+*Figure 8. A proposed functional relationship between convergent triggering and divergent associative activation. This is a conceptual diagram, not a reconstruction of biological ancestry.*
+*Hypothesized Functional Evolution — Not Established Biological History.*
+
 ## 2. Brain-inspired constraints as a method generator
 
 From the DBM perspective, temporarily set aside the convenience of scanning every memory or moving all stored information to a central processor. Ask instead whether a cue could activate only relevant local structures, whether several cues could share an entrance, and whether preparation could begin before recognition is complete.
