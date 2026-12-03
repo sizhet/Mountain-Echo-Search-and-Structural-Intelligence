@@ -226,6 +226,15 @@ Mountain-Echo-Search-and-Structural-Intelligence/
 ├── research/     # Six research governance documents
 ├── figures/      # Eight canonical illustrations
 ├── relay/        # Incremental Relay Pieces
+│   ├── README.md
+│   └── RP-001-Multi-Plane-Organizational-Intelligence
+│         ├── README.md
+│         ├── examples/     # Five synthetic teaching labs
+│         ├── specs/        # Four proposed interface contracts
+│         ├── extensions/   # Four candidate research relays
+│         ├── research/     # Four research governance documents
+│         └── figures/      # Four canonical illustrations
+│
 └── release/      # Release notes and ResearchGate materials
 ```
 

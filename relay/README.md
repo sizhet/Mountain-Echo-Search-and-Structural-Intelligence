@@ -49,20 +49,24 @@ See [Future directions](../FUTURE-DIRECTIONS.md) for the detailed research agend
 
 Each substantial contribution should be self-contained. Use the following suggested layout, omitting directories that are not needed. This is a proposed convention, not a list of existing files.
 
+###Repository organizatio
+
 ```text
-relay/
-  README.md
-  RP-001-Short-Descriptive-Title/
-    README.md
-    RP-001-Short-Descriptive-Title.md
-    specs/
-    examples/
-    extensions/
-    research/
-      CLAIMS-AND-EVIDENCE.md
-      TESTABLE-HYPOTHESES.md
-      OPEN-RESIDUALS-AND-RELAY.md
-    figures/
+Mountain-Echo-Search-and-Structural-Intelligence/
+├── README.md
+...
+│
+├── relay/        # Incremental Relay Pieces
+│   ├── README.md
+│   └── RP-001-Multi-Plane-Organizational-Intelligence
+│         ├── README.md
+│         ├── examples/     # Five synthetic teaching labs
+│         ├── specs/        # Four proposed interface contracts
+│         ├── extensions/   # Four candidate research relays
+│         ├── research/     # Four research governance documents
+│         └── figures/      # Four canonical illustrations
+│
+└── release/      # Release notes and ResearchGate materials
 ```
 
 The local README identifies the baseline revision, research question, contribution, reading order, dependencies and validation status. Small contributions may use a single Markdown document instead. Do not create empty files merely to satisfy the layout.

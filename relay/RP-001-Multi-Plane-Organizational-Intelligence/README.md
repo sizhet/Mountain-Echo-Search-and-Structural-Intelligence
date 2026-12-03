@@ -28,6 +28,26 @@ Three complementary levels are distinguished:
 
 **Semantic Coupling, Algorithmic Decoupling.** A plane may use a chain, group, differential tree or another topology without reproducing the native object's internal algorithm. Coupling remains explicit through registration, identity, perspective alignment, activation, response collection, versioning and lifecycle interfaces. Native preservation does not prohibit legitimate updates or derived copies; projections must not silently become authoritative state.
 
+###Repository organizatio
+
+```text
+Mountain-Echo-Search-and-Structural-Intelligence/
+├── README.md
+...
+│
+├── relay/        # Incremental Relay Pieces
+│   ├── README.md
+│   └── RP-001-Multi-Plane-Organizational-Intelligence
+│         ├── README.md
+│         ├── examples/     # Five synthetic teaching labs
+│         ├── specs/        # Four proposed interface contracts
+│         ├── extensions/   # Four candidate research relays
+│         ├── research/     # Four research governance documents
+│         └── figures/      # Four canonical illustrations
+│
+└── release/      # Release notes and ResearchGate materials
+```
+
 ## 3. Three motivating paths
 
 ![Three paths to organizational intelligence](figures/Fig-002-Three-Paths-to-Organizational-Intelligence.png)
