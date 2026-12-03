@@ -39,7 +39,7 @@ Paths below are intended repository paths, not claims that accepted PNG files al
 **Caption:** A query selectively activates perspective-associated knowledge through calls and echoes. The mountain landscape is a computational metaphor, not a model of acoustic propagation or brain anatomy.
 
 ```markdown
-![Figure 1 — A caller activates selected mountains and receives evidence-bearing echoes.](../figures/Fig-001-The-Mountain-Echo-Metaphor.png)
+![Figure 1 — A caller activates selected mountains and receives evidence-bearing echoes.](figures/Fig-001-The-Mountain-Echo-Metaphor.png)
 
 *Figure 1. A query selectively activates perspective-associated knowledge through calls and echoes. Conceptual metaphor, not a biological mechanism.*
 ```
@@ -57,7 +57,7 @@ Paths below are intended repository paths, not claims that accepted PNG files al
 **Caption:** Vertical IR structures preserve knowledge ownership and internal relations, while horizontal perspective associations support selective cross-IR localization. Logical associations do not prescribe a physical network topology.
 
 ```markdown
-![Figure 2 — Vertical knowledge trees intersect horizontal perspective associations.](../figures/Fig-002-Vertical-IRs-and-Horizontal-Links.png)
+![Figure 2 — Vertical knowledge trees intersect horizontal perspective associations.](figures/Fig-002-Vertical-IRs-and-Horizontal-Links.png)
 
 *Figure 2. Vertical IR structures preserve ownership; horizontal perspective associations support selective cross-IR localization.*
 ```
@@ -75,7 +75,7 @@ Paths below are intended repository paths, not claims that accepted PNG files al
 **Caption:** Optional differential structures support adaptive coarse-to-fine localization. Refinement and widening are controlled by evidence, resource budgets and applicable guarantees; a learned alignment is not automatically an exact match.
 
 ```markdown
-![Figure 3 — Adaptive localization with coarse and fine entrances, refinement and widening.](../figures/Fig-003-Differential-Localization.png)
+![Figure 3 — Adaptive localization with coarse and fine entrances, refinement and widening.](figures/Fig-003-Differential-Localization.png)
 
 *Figure 3. Optional differential structures support adaptive localization under evidence, budget and guarantee constraints.*
 ```
@@ -93,7 +93,7 @@ Paths below are intended repository paths, not claims that accepted PNG files al
 **Caption:** Individual, parallel-individual, group and hierarchical calling are alternative addressing and scheduling organizations. Group addressing can compress caller operations without necessarily reducing total propagation or comparison work.
 
 ```markdown
-![Figure 4 — Four calling organizations and independently selectable echo policies.](../figures/Fig-004-Individual-and-Group-Calling.png)
+![Figure 4 — Four calling organizations and independently selectable echo policies.](figures/Fig-004-Individual-and-Group-Calling.png)
 
 *Figure 4. Calling organization and echo policy are independent design dimensions; fewer caller operations do not guarantee less total work.*
 ```
@@ -111,7 +111,7 @@ Paths below are intended repository paths, not claims that accepted PNG files al
 **Caption:** Candidate-local accumulators integrate deduplicated evidence while recognition competes with further exploration. Early stopping requires an appropriate decision policy and, for exact results, valid bounds on remaining and unseen competitors.
 
 ```markdown
-![Figure 5 — Candidate-local evidence accumulation, competition and bounded stopping.](../figures/Fig-005-Echo-Accumulation-and-Early-Recognition.png)
+![Figure 5 — Candidate-local evidence accumulation, competition and bounded stopping.](figures/Fig-005-Echo-Accumulation-and-Early-Recognition.png)
 
 *Figure 5. Local evidence accumulation supports competition, active waiting and bounded stopping without treating missing evidence as negative evidence.*
 ```
@@ -129,7 +129,7 @@ Paths below are intended repository paths, not claims that accepted PNG files al
 **Caption:** Knowledge entities may progress from passive storage toward responsive, adaptive, proactive and anticipatory participation. These are conceptual capabilities, not consciousness claims or a mandatory developmental sequence.
 
 ```markdown
-![Figure 6 — Six conceptual levels of discoverability and bidirectional discovery.](../figures/Fig-006-When-Passive-Pieces-Come-Alive.png)
+![Figure 6 — Six conceptual levels of discoverability and bidirectional discovery.](figures/Fig-006-When-Passive-Pieces-Come-Alive.png)
 
 *Figure 6. Knowledge can participate in improving its own discoverability, subject to explicit validation and resource constraints.*
 ```
@@ -147,7 +147,7 @@ Paths below are intended repository paths, not claims that accepted PNG files al
 **Caption:** Knowledge, search structures and search methods may co-evolve through evidence and residual-driven updates. Anticipatory preparation is evaluated against future realized utility and its full lifecycle cost.
 
 ```markdown
-![Figure 7 — Knowledge, search structure and search method co-evolution.](../figures/Fig-007-Triple-Co-Evolution.png)
+![Figure 7 — Knowledge, search structure and search method co-evolution.](figures/Fig-007-Triple-Co-Evolution.png)
 
 *Figure 7. Three growth dimensions interact through evidence, residuals and validated structural deltas.*
 ```
@@ -165,9 +165,10 @@ Paths below are intended repository paths, not claims that accepted PNG files al
 **Caption:** Shared danger triggering and generalized associative search may share functional motifs. The illustrated progression is a candidate evolutionary hypothesis, not a demonstrated historical sequence; alternative explanations remain open.
 
 ```markdown
-![Figure 8 — Convergent danger triggering, divergent activation and a hypothetical functional progression.](../figures/Fig-008-From-Danger-Triggering-to-Search.png)
+![Figure 8 — Convergent danger triggering, divergent activation and a hypothetical functional progression.](figures/Fig-008-From-Danger-Triggering-to-Search.png)
 
-*Figure 8. A candidate functional relay from shared triggering to generalized search. Hypothesis, not an established biological timeline.*
+*Figure 8. A proposed functional relationship between convergent triggering and divergent associative activation. This is a conceptual diagram, not a reconstruction of biological ancestry.*
+*Hypothesized Functional Evolution — Not Established Biological History.*
 ```
 
 **Acceptance:** distinguish readiness from identity recognition; do not imply danger is the only evolutionary driver. No dates, anatomical pathways or phylogenetic claims without independent evidence.
