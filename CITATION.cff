@@ -8,7 +8,7 @@ authors:
   - name: GPT-Obot
 version: 0.1.0
 license: Apache-2.0
-date-released: '2026-12-02'
+date-released: '2026-12-03'
 repository-code: "https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence"
 abstract: >-
   MES-SI is a brain-inspired, specification-first research framework for
